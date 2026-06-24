@@ -594,7 +594,7 @@ export default function App() {
   const [empTab, setEmpTab] = useState("companies");
   const [erTab, setErTab] = useState("jobs");
   const [selectedCompanyId, setSelectedCompanyId] = useState(1);
-  const [companies, setCompanies] = useState(initialCompanies);
+  const [companies] = useState(initialCompanies);
   const [jobs, setJobs] = useState(initialJobs);
   const [applications, setApplications] = useState([]);
   const [toast, setToast] = useState(null);
